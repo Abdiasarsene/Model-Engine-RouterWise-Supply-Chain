@@ -1,0 +1,11 @@
+# Directories
+build/
+dataset/
+Model_Engine_RouterWise.egg-info/
+router_data/
+__pycache__/
+trainer/
+artefacts/
+
+# Files
+.env
