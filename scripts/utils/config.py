@@ -17,6 +17,7 @@ class Settings(BaseSettings):
         extra="ignore"
     )
 
+
 def get_settings():
     return Settings()
 
